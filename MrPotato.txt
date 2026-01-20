@@ -1,3 +1,6 @@
 Cabeza
 Piernas
 Brazos
+
+Pelo
+Delantal
